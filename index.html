@@ -313,6 +313,8 @@ body:is([data-page="options"],[data-page="menu"]) #darklogo .dlwhole{display:non
 .instrtitle{position:absolute;left:5.6cqw;width:89cqw;top:22cqw;height:9cqw;display:flex;align-items:center;justify-content:center;font-size:7cqw;font-weight:800;color:var(--text);letter-spacing:.02em}
 .instrbox h3{margin:1.2em 0 .5em;font-size:1.05em;font-weight:800;letter-spacing:.02em}
 .instrbox b{font-weight:800}
+.instrbox .note{font-size:.85em;opacity:.85;font-style:italic}
+.instrbox .ex{margin:0 0 1em 1em;padding-left:.6em;border-left:max(1px,.4cqw) solid var(--text);font-size:.92em}
 .instrbox .toc,.instrbox .toc ol{list-style:none;margin:0;padding:0}
 .instrbox .toc{margin-bottom:.4em}
 .instrbox .toc ol{padding-left:1.4em}
@@ -1331,25 +1333,41 @@ const INSTRUCTIONS_HTML = `
 <li><button type="button" data-go="ins2">2. GAME MODES</button>
   <ol><li><button type="button" data-go="ins21">2.1 Practice</button></li><li><button type="button" data-go="ins22">2.2 Challenge</button></li><li><button type="button" data-go="ins23">2.3 Repeat</button><ol><li><button type="button" data-go="ins231">2.3.1 Re-list Mistakes!</button></li></ol></li><li><button type="button" data-go="ins24">2.4 Match!</button></li></ol></li>
 <li><button type="button" data-go="ins3">3. HINTS</button></li>
-<li><button type="button" data-go="ins4">4. ABOUT</button></li>
+<li><button type="button" data-go="ins4">4. WHERE TO GET PAIRS</button></li>
+<li><button type="button" data-go="ins5">5. UPDATING THE APP</button></li>
+<li><button type="button" data-go="ins6">6. ABOUT</button></li>
 </ol>
 <h3 id="ins1">1. PAIRS</h3>
 <p id="ins11">1.1 <b>Text pairs</b> can be added to the <b>list</b> on the <b>Pairs Bank</b> page. Every line there is a <b>pair</b>, and the two parts of a pair are separated by a <b>comma</b>.</p>
 <p>For <b>example</b>: "left, right" or "house, casa" or even "02-09-1945, End of WW2".</p>
 <p>At least <b>5</b> pairs are needed to start a game. Pairs can be <b>imported</b> from a TXT file with the <b>IM</b> button at the bottom of the <b>Pairs Bank</b> page. Pairs can be <b>exported</b> as a TXT file, with the date and the number of pairs in its name, using the <b>EX</b> button.</p>
+<p>The <b>Pairs Bank</b> is saved only in your browser. <b>Export it with EX regularly</b> as a backup, so you don't lose it when you clear your browser's <b>cookies and site data</b>.</p>
 <p id="ins12">1.2 <b>Image/Sound pairs</b> require you to select a <b>folder</b> with image/audio files (on some devices, select the files individually) that will be used for the game.</p>
 <p>At least <b>5</b> files are needed. Images and sounds are paired with the text in their <b>file name</b>. Images must be in <b>JPG</b> or <b>PNG</b> format and audio files must be in <b>WAV</b> or <b>MP3</b> format. Recommended image size: 400×300 px.</p>
+<p>On <b>Android</b>, use <b>Chrome</b>: some other browsers can't open the folder or file pickers.</p>
 <h3 id="ins2">2. GAME MODES</h3>
 <p id="ins21">2.1 <b>Practice</b> mode uses <b>20</b> pairs of your choosing from the Pairs Bank. Before the game starts, pick a button with the <b>rows</b> of the Pairs Bank list you want to play, for example "1-20" or "21-40". It requires you to match <b>60</b> pairs with no time limit.</p>
+<p>A small <b>dot</b> in the top right corner marks the button you played most recently. If the Pairs Bank changes size, the dot moves to the button closest to the rows you last played.</p>
 <p id="ins22">2.2 <b>Challenge</b> mode uses <b>20</b> pairs of your choosing from the Pairs Bank, picked the same way as in <b>Practice</b>. It requires you to match <b>60</b> pairs in <b>60</b> seconds. No hints are available in this mode!</p>
 <p id="ins23">2.3 <b>Repeat</b> mode uses <b>every pair</b> on the Pairs Bank list. It requires you to match <b>120</b> pairs with no time limit.</p>
 <p id="ins231">2.3.1 <b>Re-list Mistakes!</b> After a round of <b>Repeat</b> mode, you can press the <b>Re-list Top 5 Mistakes</b> button. It moves the pairs involved in the top 5 mistakes of that round to the <b>bottom</b> of your Pairs Bank list, which makes them instantly available in <b>Practice</b> and <b>Challenge</b> modes: they are always in the <b>last</b> button on the list of rows.</p>
 <p id="ins24">2.4 <b>Match!</b> mode uses <b>all eligible files</b> in the folder you selected. It requires you to match <b>60</b> pairs with no time limit.</p>
 <h3 id="ins3">3. HINTS</h3>
 <p>Selecting the same card again after an incorrect match will give you a moment to think and then show you its correct match. Hints are disabled in <b>Challenge</b> mode.</p>
-<h3 id="ins4">4. ABOUT</h3>
-<p>Paper Pre-Pairs is a "Match Two" game, where users provide their own pairs. The game is made for educational purposes and it is free to play. Idea, Design*, Sounds and Art** are human-made. Code was implemented by AI (Anthropic's Claude).</p>
-<p class="note">* Some color grading is the result of prompt-based color corrections and color baking implemented by AI (Anthropic's Claude).<br>** Pictograms on small buttons, like the ones in the Options menu, are drawn by AI (Anthropic's Claude).</p>`;
+<h3 id="ins4">4. WHERE TO GET PAIRS</h3>
+<p><b>Build your own list.</b> If you're just starting something new, like a language, start with a few pairs and add more as you learn. Just remember to <b>export</b> it regularly.</p>
+<p><b>Ask an AI chatbot.</b> Any AI chatbot can make a list for you in the right format. The trick is to describe the format exactly, because the game splits each line at the comma. For example:</p>
+<p class="ex">Make a list of the 200 most common Spanish words with their English translations. Format: one pair per line, written as "Spanish word, English translation". Use exactly one comma per line, only between the two parts. No numbering, no headings and no other text. Keep each part short (one to three words).</p>
+<p>Copy the answer into the <b>Pairs Bank</b>, or save it as a TXT file and import it with <b>IM</b>.</p>
+<p><b>AI can make mistakes.</b> Check the list before you learn from it, especially dates, facts and translations.</p>
+<h3 id="ins5">5. UPDATING THE APP</h3>
+<p>If you installed the game as an app on Android, open it while connected to the <b>internet</b>, then close it. The new version loads the next time you open it.</p>
+<h3 id="ins6">6. ABOUT</h3>
+<p>Paper Pre-Pairs is a "Match Two" game, where users provide their own pairs. The game is made for educational purposes and it is free to play. Idea, Design*, Sounds and Art** are made by <b>Harfo L'Orun</b>. Code was implemented by AI (Anthropic's Claude).</p>
+<p>The word lists, images and sounds you add to the game are your own. They <b>stay on your device</b> and aren't uploaded anywhere.</p>
+<p>Fonts: Nunito, Noto Serif, Noto Sans, Oswald and Saira Stencil, all under the SIL Open Font License 1.1.</p>
+<p class="note">* Some color grading is the result of prompt-based color corrections and color baking implemented by AI (Anthropic's Claude).<br>** Pictograms on small buttons, like the ones in the Options menu, are drawn by AI (Anthropic's Claude).</p>
+<p>© 2026 Harfo L'Orun. All rights reserved.</p>`;
 function instructionsBox(){
   const box = mk("div","instrbox");
   box.tabIndex = 0;   // scrollable with the keyboard too

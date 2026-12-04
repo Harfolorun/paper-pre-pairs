@@ -21,7 +21,7 @@ Text pairs are added to the list on the **Pairs Bank** page. Every line is one *
 For example: `left, right` or `house, casa` or even `02-09-1945, End of WW2`.
 
 - At least **5** pairs are needed to start a game.
-- **[IM]** (import) loads pairs from a TXT file.
+- **[IM]** (import) loads pairs from a TXT file and adds them to the list (your existing pairs are kept).
 - **[EX]** (export) saves your pairs as a TXT file, with the date and the number of pairs in its name.
 
 **Pairs Bank** is saved in your browser. **Export it with [EX] regularly** as a backup, so you don't lose it when you clear your browser's *cookies and site data*.
