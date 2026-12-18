@@ -5,6 +5,9 @@
 A "Match Two" game where **you provide the pairs**. Write your own word lists, or use folders of images or sounds, and practice them by matching. It's made for learning, especially languages, and it's **free to play**.
 
 The game runs in your browser on phones and PCs. On Android it can also be installed as an app that works offline.
+
+**( ! )** Screenshots are currently outdated. Sounds are WiP.
+
 <p align="center">
 <img width="260" alt="MainMenu" src="https://github.com/user-attachments/assets/b9996b32-bb98-43f2-8deb-a62a80c671ae" />  <img width="260" alt="WordsGame" src="https://github.com/user-attachments/assets/3bcd056a-e45a-419a-9460-3415dfeb20b5" />  <img width="260" alt="MatchingGame" src="https://github.com/user-attachments/assets/7c7af428-e9ec-4b1d-99b5-4f7845a98381" /> 
 <img width="260" alt="SoundsGame" src="https://github.com/user-attachments/assets/2dfcd771-3aee-4fa8-9e5c-ce53a1207a67" />  <img width="260" alt="ImagesGame" src="https://github.com/user-attachments/assets/ca3d2a5a-83c1-4500-b3ea-288a4a4e647c" />  <img width="260" alt="ColorThemes" src="https://github.com/user-attachments/assets/4d6a2382-5a53-492c-90ef-436b0aec8a74" />
